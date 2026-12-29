@@ -1,0 +1,69 @@
+{
+  "workflow_revision": "1025",
+  "runtime_revision": "source-four-stage-2",
+  "scope": "local_four_stage_modeling",
+  "steps": [
+    "recognition",
+    "dimension_binding",
+    "compile",
+    "model"
+  ],
+  "four_stage_workflow": {
+    "revision": "source-four-stage-2",
+    "steps": [
+      "recognition",
+      "dimension_binding",
+      "compile",
+      "model"
+    ],
+    "default": true,
+    "removed_default_requirements": [
+      "interpretation_hypotheses",
+      "candidate_dispositions",
+      "annotation_sweeps",
+      "shape_decomposition",
+      "material_probes",
+      "independent_verification_table",
+      "preview_images",
+      "separate_projection_comparison",
+      "separate_delivery_review",
+      "checkpoint_workflow",
+      "phase_report"
+    ],
+    "retained": [
+      "actual_parameter_binding",
+      "quantity_and_unit",
+      "source_endpoint_evidence",
+      "compound_component_roles",
+      "compile_integrity",
+      "native_rebuild_save_and_body_validity"
+    ],
+    "legacy_policy": "Explicit source-four-stage-1 and source-workflow-2/3/4/5 keep original rules; new inputs use source-four-stage-2.",
+    "native_validation": "not_run",
+    "general_accuracy_or_speedup_claim": false
+  },
+  "drawing_recognition": {
+    "primary_interpreter": "connected_ai_vision",
+    "local_ocr": "disabled"
+  },
+  "dimension_binding": {
+    "source_literal_preserved": true,
+    "actual_parameter_binding": true,
+    "source_endpoint_evidence": true,
+    "compound_component_roles": true,
+    "signed_source_direction": "source-model-direction-1"
+  },
+  "compile": {
+    "source_and_parameter_integrity": true,
+    "legacy_policy": "Explicit source-four-stage-1 and source-workflow-2/3/4/5 keep original rules; new inputs use source-four-stage-2."
+  },
+  "model": {
+    "tool": "cad_build_model",
+    "save_native_file": true,
+    "internal_save_readback_preserved": true,
+    "mandatory_previews": false,
+    "separate_delivery_review": false
+  },
+  "reference": "skills/auto-solidworks/SKILL.md",
+  "full_drawing_equivalence": false
+}

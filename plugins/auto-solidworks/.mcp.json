@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "solidworks-mcp-sp05": {
+      "title": "SolidWorks MCP · SP05",
+      "description": "本地 SolidWorks 2025 SP05 零件、装配和工程图；毫米制，专属工作目录与版本保护。",
+      "cwd": ".",
+      "command": "pwsh.exe",
+      "args": [
+        "-NoLogo",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "./scripts/run-auto-solidworks-mcp.ps1"
+      ]
+    }
+  }
+}

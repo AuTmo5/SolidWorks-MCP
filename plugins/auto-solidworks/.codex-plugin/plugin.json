@@ -1,0 +1,32 @@
+{
+  "name": "solidworks-mcp-sp05",
+  "version": "1228.1.0",
+  "description": "本地 SolidWorks 零件建模、装配与原生工程图导出。",
+  "author": {
+    "name": "AuTmo5"
+  },
+  "keywords": [
+    "solidworks",
+    "cad",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "SolidWorks MCP · 2025 SP05",
+    "shortDescription": "按尺寸或图纸创建完整约束的零件、装配与原生工程图。",
+    "longDescription": "在本机 SolidWorks 2025 SP05 中创建可编辑的参数化模型，执行互斥保护，并优先将版本化交付物写入指定的本机专属工作目录。",
+    "developerName": "AuTmo5",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "创建一块 80 × 50 × 10 mm 的安装板，保存为 SLDPRT。",
+      "按这张工程图创建 SolidWorks 零件。",
+      "把这些本地零件按给定基准装配，保存为 SLDASM。"
+    ],
+    "brandColor": "#D71920"
+  }
+}

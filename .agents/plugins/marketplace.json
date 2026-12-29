@@ -1,0 +1,20 @@
+{
+  "name": "solidworks-mcp-local",
+  "interface": {
+    "displayName": "SolidWorks MCP"
+  },
+  "plugins": [
+    {
+      "name": "solidworks-mcp-sp05",
+      "source": {
+        "source": "local",
+        "path": "./plugins/auto-solidworks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+**/bin/
+**/obj/
+**/__pycache__/
+*.py[cod]
+artifacts/
+dist/
+backups/
+plugins/auto-solidworks/runtime/
+.vs/
+.env
+.env.*
+!.env.example
+*.user
+*.suo
+plugins/auto-solidworks/skills/auto-solidworks/references/native-evidence*/
+
+# Verified build toolchain, kept local to this fork.
+.tools/
+
+# Local CAD outputs and execution state
+*.sldprt
+*.sldasm
+*.slddrw
+*.step
+*.stp
+*.stl
+*.log
+*.dll
+*.exe
+deliveries/
